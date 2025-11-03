@@ -1,0 +1,21 @@
+# 编译目录（核心忽略项）
+/build/
+
+# 可执行文件
+cpp_test
+my_timer
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CMakeConfigureLog.yaml
+
+# IDE 配置
+.vscode/
+
+# 临时文件
+*.swp
+*.log
+*.o
